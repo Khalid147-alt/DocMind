@@ -1,0 +1,26 @@
+# Keep the build context small and free of local state / secrets.
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local runtime state — never ship into the image.
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+chroma_db/
+
+# Secrets — set these as HF Space Secrets, never bake them in.
+.env
+
+# Caches / tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Smoke-test artifacts (named _smoke_*.py) and editor cruft
+_smoke_*.py
+.vscode/
+.idea/

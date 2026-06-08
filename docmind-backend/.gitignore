@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+chroma_db/
+.DS_Store
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
